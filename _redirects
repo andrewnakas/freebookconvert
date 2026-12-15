@@ -1,61 +1,62 @@
 # Cloudflare Pages redirects
 # Docs: https://developers.cloudflare.com/pages/configuration/redirects/
 
-# Pretty URLs (rewrite, status 200 = no redirect, just serve)
+# Short URLs: 301 to the canonical /pages/ URL (the one in sitemap.xml and
+# each page's canonical tag), so the same page isn't served at two addresses.
 # Books / documents
-/epub-to-pdf     /pages/epub-to-pdf.html  200
-/pdf-to-epub     /pages/pdf-to-epub.html  200
-/cbz-to-pdf      /pages/cbz-to-pdf.html   200
-/epub-to-txt     /pages/epub-to-txt.html  200
-/pdf-to-jpg      /pages/pdf-to-jpg.html   200
-/images-to-pdf   /pages/images-to-pdf.html 200
+/epub-to-pdf     /pages/epub-to-pdf  301
+/pdf-to-epub     /pages/pdf-to-epub  301
+/cbz-to-pdf      /pages/cbz-to-pdf   301
+/epub-to-txt     /pages/epub-to-txt  301
+/pdf-to-jpg      /pages/pdf-to-jpg   301
+/images-to-pdf   /pages/images-to-pdf 301
 
 # Images
-/heic-to-pdf     /pages/heic-to-pdf.html  200
-/heic-to-jpg     /pages/heic-to-jpg.html  200
-/heic-to-png     /pages/heic-to-png.html  200
-/jpg-to-png      /pages/jpg-to-png.html   200
-/jpg-to-webp     /pages/jpg-to-webp.html  200
-/png-to-jpg      /pages/png-to-jpg.html   200
-/png-to-webp     /pages/png-to-webp.html  200
-/webp-to-jpg     /pages/webp-to-jpg.html  200
-/webp-to-png     /pages/webp-to-png.html  200
+/heic-to-pdf     /pages/heic-to-pdf  301
+/heic-to-jpg     /pages/heic-to-jpg  301
+/heic-to-png     /pages/heic-to-png  301
+/jpg-to-png      /pages/jpg-to-png   301
+/jpg-to-webp     /pages/jpg-to-webp  301
+/png-to-jpg      /pages/png-to-jpg   301
+/png-to-webp     /pages/png-to-webp  301
+/webp-to-jpg     /pages/webp-to-jpg  301
+/webp-to-png     /pages/webp-to-png  301
 
 # Static
-/about           /pages/about.html        200
-/privacy         /pages/privacy.html      200
-/terms           /pages/terms.html        200
-/contact         /pages/contact.html      200
+/about           /pages/about        301
+/privacy         /pages/privacy      301
+/terms           /pages/terms        301
+/contact         /pages/contact      301
 
 # Added so every converter also answers at a short URL
-/heic-to-jpg-chromebook   /pages/heic-to-jpg-chromebook.html 200
-/image-to-text            /pages/image-to-text.html 200
-/jpg-to-cbz               /pages/jpg-to-cbz.html 200
-/jpg-to-pdf               /pages/jpg-to-pdf.html 200
-/jpg-to-png-sublimation   /pages/jpg-to-png-sublimation.html 200
-/merge-pdf                /pages/merge-pdf.html 200
-/pdf-for-boox             /pages/pdf-for-boox.html 200
-/pdf-for-kindle-scribe    /pages/pdf-for-kindle-scribe.html 200
-/pdf-for-kobo             /pages/pdf-for-kobo.html 200
-/pdf-for-remarkable       /pages/pdf-for-remarkable.html 200
-/pdf-ocr                  /pages/pdf-ocr.html 200
-/pdf-to-epub-with-chapters /pages/pdf-to-epub-with-chapters.html 200
-/pdf-to-png               /pages/pdf-to-png.html 200
-/png-for-cricut           /pages/png-for-cricut.html 200
-/png-to-pdf               /pages/png-to-pdf.html 200
-/recipe-screenshot-to-text /pages/recipe-screenshot-to-text.html 200
-/scanned-pdf-to-text      /pages/scanned-pdf-to-text.html 200
-/screenshots-to-pdf-android /pages/screenshots-to-pdf-android.html 200
-/screenshots-to-pdf-iphone /pages/screenshots-to-pdf-iphone.html 200
-/searchable-pdf           /pages/searchable-pdf.html 200
-/webp-to-pdf              /pages/webp-to-pdf.html 200
-
-# 404 fallback
-/*               /404.html                404
+/heic-to-jpg-chromebook   /pages/heic-to-jpg-chromebook 301
+/image-to-text            /pages/image-to-text 301
+/jpg-to-cbz               /pages/jpg-to-cbz 301
+/jpg-to-pdf               /pages/jpg-to-pdf 301
+/jpg-to-png-sublimation   /pages/jpg-to-png-sublimation 301
+/merge-pdf                /pages/merge-pdf 301
+/pdf-for-boox             /pages/pdf-for-boox 301
+/pdf-for-kindle-scribe    /pages/pdf-for-kindle-scribe 301
+/pdf-for-kobo             /pages/pdf-for-kobo 301
+/pdf-for-remarkable       /pages/pdf-for-remarkable 301
+/pdf-ocr                  /pages/pdf-ocr 301
+/pdf-to-epub-with-chapters /pages/pdf-to-epub-with-chapters 301
+/pdf-to-png               /pages/pdf-to-png 301
+/png-for-cricut           /pages/png-for-cricut 301
+/png-to-pdf               /pages/png-to-pdf 301
+/recipe-screenshot-to-text /pages/recipe-screenshot-to-text 301
+/scanned-pdf-to-text      /pages/scanned-pdf-to-text 301
+/screenshots-to-pdf-android /pages/screenshots-to-pdf-android 301
+/screenshots-to-pdf-iphone /pages/screenshots-to-pdf-iphone 301
+/searchable-pdf           /pages/searchable-pdf 301
+/webp-to-pdf              /pages/webp-to-pdf 301
 
 # Audiobooks
-/epub-to-audiobook        /pages/epub-to-audiobook.html 200
-/pdf-to-audiobook         /pages/pdf-to-audiobook.html 200
-/read-aloud               /pages/read-aloud.html 200
-/mp3-to-m4b               /pages/mp3-to-m4b.html 200
-/m4b-to-mp3               /pages/m4b-to-mp3.html 200
+/epub-to-audiobook        /pages/epub-to-audiobook 301
+/pdf-to-audiobook         /pages/pdf-to-audiobook 301
+/read-aloud               /pages/read-aloud 301
+/mp3-to-m4b               /pages/mp3-to-m4b 301
+/m4b-to-mp3               /pages/m4b-to-mp3 301
+
+# 404 fallback (must stay last: the first matching rule wins)
+/*               /404.html                404
